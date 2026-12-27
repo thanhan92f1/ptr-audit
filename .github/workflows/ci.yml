@@ -30,6 +30,7 @@ jobs:
       - name: go vet
         run: go vet ./...
       - name: go test -race
+        shell: bash
         run: go test -race -count=1 -coverprofile=coverage.out ./...
       - name: Coverage
         shell: bash
