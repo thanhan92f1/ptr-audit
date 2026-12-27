@@ -1,0 +1,6 @@
+/dist/
+/ptr-audit
+/ptr-audit.exe
+*.test
+*.out
+coverage.txt
